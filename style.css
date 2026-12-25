@@ -1,0 +1,5 @@
+body{font-family:Georgia,'Times New Roman',serif;max-width:760px;margin:0 auto;padding:24px 18px;line-height:1.7;color:#1f2933;background:#fbfaf7}
+header{border-bottom:2px solid #7a1f2b;margin-bottom:24px;padding-bottom:10px}header a{color:#7a1f2b;text-decoration:none;font-weight:bold}
+nav{font-size:15px;margin-top:6px}nav a{margin-right:14px;color:#334e68}h1{font-size:30px;line-height:1.25;color:#102a43}h2{font-size:21px;color:#7a1f2b;margin-top:30px}
+a{color:#7a1f2b}footer{margin-top:40px;border-top:1px solid #d9d4c7;padding-top:14px;font-size:14px;color:#52606d}.note{background:#f1ede4;padding:12px 16px;border-left:4px solid #7a1f2b}
+.card{background:#fff;border:1px solid #e4dfd3;padding:14px 18px;margin:14px 0}.card h3{margin:0 0 6px}
